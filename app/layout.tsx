@@ -3,7 +3,7 @@ import type { ReactNode } from 'react';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Muhammad Saad Salman | Building better web experiences',
+  title: 'Muhammad Saad Salman | Building Better Web Experiences',
   description:
     'Muhammad Saad Salman is a CMS & Frontend Developer building responsive, high-performance websites with thoughtful design and modern development.',
 };
