@@ -35,9 +35,7 @@ export default function Contact() {
         width={1448}
         height={1086}
       />
-      <p style={{ fontSize: 12, opacity: 0.75, margin: '12px 0' }}>
-        Portfolio imagery is AI-generated for illustrative purposes.
-      </p>
+      
     </section>
   );
 }
