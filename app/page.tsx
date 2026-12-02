@@ -7,6 +7,7 @@ import Faq from '@/components/Faq';
 import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
 import BackToTop from '@/components/BackToTop';
+import WhatsAppButton from '@/components/WhatsAppButton';
 import ScrollEffects from '@/components/behaviors/ScrollEffects';
 import HeadingReveal from '@/components/behaviors/HeadingReveal';
 import CareerStack from '@/components/behaviors/CareerStack';
@@ -23,6 +24,7 @@ export default function Page() {
       <Faq />
       <Contact />
       <Footer />
+      <WhatsAppButton />
       <BackToTop />
       {/* Behaviour-only client components (no markup). Keep them last so
           ScrollTrigger instances are created after the pinned sections. */}
