@@ -133,3 +133,24 @@ nav .links{display:none}
 .career-frame .career-img{order:0!important}
 .career-frame .career:nth-child(even) .career-img{order:-1!important}
 }
+
+/* ===== Sticky stacked career cards (scroll reveal, one by one) ===== */
+.career-stack.sticky-stack,
+.career-stack.sticky-stack .career-stage,
+.career-stack.sticky-stack .career-frame{display:block!important;position:static!important;height:auto!important;min-height:0!important;overflow:visible!important;background:none!important;border-radius:0!important;contain:none!important}
+.career-stack.sticky-stack .career{position:sticky!important;top:max(40px,calc((100svh - min(calc(100svh - 120px),600px)) / 2))!important;translate:none!important;clip-path:none!important;opacity:1;visibility:visible!important;display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)!important;grid-template-rows:minmax(0,1fr)!important;align-items:stretch!important;height:min(calc(100svh - 120px),600px)!important;min-height:0!important;margin:0 0 14vh!important;border:1px solid #294740!important;border-radius:14px!important;overflow:hidden!important;background:#102825!important;transform-origin:center top;will-change:transform}
+.career-stack.sticky-stack .career:last-child{margin-bottom:14vh!important}
+.career-stack.sticky-stack .career-copy{display:flex;flex-direction:column;justify-content:center;min-height:0;overflow:auto}
+.career-stack.sticky-stack .career-img{order:0!important;height:100%!important;min-height:0!important;display:block!important;overflow:hidden}
+.career-stack.sticky-stack .career:nth-child(even) .career-img{order:-1!important}
+.career-stack.sticky-stack .career-img img{width:100%!important;height:100%!important;object-fit:cover!important;transform:none!important}
+@media(max-width:900px){
+.career-stack.sticky-stack .career{top:84px!important;grid-template-columns:1fr!important;grid-template-rows:auto minmax(0,1fr)!important;height:min(calc(100svh - 110px),680px)!important;margin-bottom:10vh!important}
+.career-stack.sticky-stack .career-img,.career-stack.sticky-stack .career:nth-child(even) .career-img{order:1!important}
+.career-stack.sticky-stack .career-copy{padding:22px!important;justify-content:flex-start}
+.career-stack.sticky-stack .career h3{font-size:clamp(30px,8vw,48px)!important;margin:10px 0!important}
+.career-stack.sticky-stack .career p{font-size:15px!important}
+}
+@media(max-height:560px){.career-stack.sticky-stack .career{position:relative!important;top:auto!important;height:auto!important;margin-bottom:28px!important}}
+.career-stack.sticky-stack .career-frame::after{content:"";display:block;height:35vh}
+.career-stack.sticky-stack .career-frame{display:flow-root!important}

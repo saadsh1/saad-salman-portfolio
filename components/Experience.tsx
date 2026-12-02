@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react';
 import { ArrowDownRight, ArrowUpRight } from 'lucide-react';
 
 const LINKEDIN = 'https://www.linkedin.com/in/muhammad-saad-salman-69ad/';
@@ -57,11 +58,15 @@ export default function Experience() {
         width={1448}
         height={1086}
       />
-      <div className="career-stack" id="career-start">
+      <div className="career-stack sticky-stack" id="career-start">
         <div className="career-stage">
           <div className="career-frame">
-            {CAREERS.map((c) => (
-              <article className="career" key={c.company}>
+            {CAREERS.map((c, i) => (
+              <article
+                className="career"
+                key={c.company}
+                style={{ '--i': i } as CSSProperties}
+              >
                 <div className="career-copy">
                   <div className="tag">{c.tag}</div>
                   <h3>{c.company}</h3>
