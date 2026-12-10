@@ -166,3 +166,9 @@ nav .links{display:none}
 #back-top{bottom:96px!important}
 @media(max-width:760px){.wa-float{right:16px;bottom:16px;width:52px;height:52px}.wa-float svg{width:28px;height:28px}#back-top{right:19px!important;bottom:80px!important;width:46px;height:46px;font-size:22px}}
 @media(prefers-reduced-motion:reduce){.wa-float:before{animation:none;display:none}}
+
+/* Match project CTAs to the existing hero button. */
+#projects .project-cta{background:var(--lime);color:#102825;max-width:100%;gap:24px}
+#projects .project-cta svg{background:var(--green);color:white;flex-shrink:0}
+#projects .project-cta:hover{background:var(--green);color:white}
+#projects .project-cta:hover svg{background:var(--lime);color:#102825}
