@@ -1,17 +1,18 @@
+import Image from 'next/image';
 import { ArrowDownRight, Download } from 'lucide-react';
 import Navbar from './Navbar';
 
 export default function Hero() {
   return (
     <header className="hero" id="home">
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
+      <Image
         alt="hero banner"
         className="hero-img"
         src="/images/hero.webp"
         width={1672}
         height={941}
-        fetchPriority="high"
+        priority
+        sizes="100vw"
       />
       <Navbar />
       <div className="hero-copy">
