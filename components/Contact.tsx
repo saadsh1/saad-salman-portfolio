@@ -27,7 +27,14 @@ export default function Contact() {
           Get in touch <ArrowUpRight />
         </a>
       </div>
-      <div className="contact-details"><div className="eyebrow">Direct contact</div><a href="mailto:saadshykh69@gmail.com">saadshykh69@gmail.com</a><a href="tel:+923244696948">+92 324 4696948</a><p>Lahore, Pakistan</p></div>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        alt="contact portrait"
+        loading="lazy"
+        src="/images/contact.webp"
+        width={1448}
+        height={1086}
+      />
       
     </section>
   );
