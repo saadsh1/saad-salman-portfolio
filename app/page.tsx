@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import { ArrowUpRight } from 'lucide-react';
 import Hero from '@/components/Hero';
 import Ticker from '@/components/Ticker';
@@ -28,7 +29,7 @@ export default function Page() {
           {[["Apex Roofing","Home services","https://apex-roofing-official.vercel.app/"],["Al Musheer","Fashion storefront","https://musheer-two.vercel.app/"],["Crusté","Artisan bakery","https://cruste.vercel.app/"],["Velocity Wear","Sportswear storefront","https://velocity-wear-five.vercel.app/"],["EMBER","Fine dining","https://ember-steakhouse-official.vercel.app/"],["FP Global","Hospitality & Hotel Management","https://fpginvestment.vercel.app/"]].map(([name,category,url],i)=>(
             <article key={url} style={{border:'1px solid #d7dcd7',borderRadius:12,overflow:'hidden',background:'#fff',display:'flex',flexDirection:'column',height:'100%'}}>
               <a href={url} target="_blank" rel="noopener noreferrer" aria-label={`Open ${name} live website`} className="project-preview" style={{display:'block',overflow:'hidden',background:'#0c2224'}}>
-                <img src={`/images/${['apex.webp.png','al-musheer.webp.png','cruste.webp.png','velocity.webp.png','ember.webp.png','fpg.png'][i]}`} alt={`${name} website homepage screenshot`} loading="lazy" decoding="async" width={1792} height={854} style={{width:'100%',height:'auto',aspectRatio:'2.05',objectFit:'contain',transition:'transform .6s cubic-bezier(.2,.8,.2,1)'}} />
+                <Image src={`/images/${['apex.webp.png','al-musheer.webp.png','cruste.webp.png','velocity.webp.png','ember.webp.png','fpg.png'][i]}`} alt={`${name} website homepage screenshot`} loading="lazy" sizes="(max-width: 480px) 88vw, (max-width: 850px) 84vw, (max-width: 1300px) 42vw, 28vw" width={1792} height={854} style={{width:'100%',height:'auto',aspectRatio:'2.05',objectFit:'contain',transition:'transform .6s cubic-bezier(.2,.8,.2,1)'}} />
               </a>
               <div style={{padding:24,display:'flex',flexDirection:'column',flex:1,alignItems:'flex-start'}}>
                 <span style={{fontSize:12,letterSpacing:2,color:"#086c50"}}>PROJECT {String(i+1).padStart(2,"0")}</span>
@@ -50,7 +51,7 @@ export default function Page() {
           {[["Meerab Properties","Real Estate","https://literary-blueviolet-sandpiper-82.hostingersite.com","meerab properties .png"],["Furnishow","Furniture & E-commerce","https://tremendous-cornflowerblue-skunk-88.hostingersite.com","furnishow.png"],["Auren","Fragrance & E-commerce","https://grateful-darkgoldenrod-cat-90.hostingersite.com","auren scents store.png"],["Milk Bar","Bakery & E-commerce","https://plentiful-blue-emu-05.hostingersite.com","milkbar bakery.png"],["Velora","Automotive Services","https://candid-khaki-octopus-03.hostingersite.com","velora car wash.png"],["Dentify Dental","Healthcare & Dental Services","https://utmost-deepskyblue-locust-20.hostingersite.com","dentify dental.png"]].map(([name,category,url,filename],i)=>(
             <article key={url} style={{border:'1px solid #d7dcd7',borderRadius:12,overflow:'hidden',background:'#fff',display:'flex',flexDirection:'column',height:'100%'}}>
               <a href={url} target="_blank" rel="noopener noreferrer" aria-label={`Open ${name} live website`} className="project-preview" style={{display:'block',overflow:'hidden',background:'#0c2224'}}>
-                <img src={`/images/${encodeURIComponent(filename)}`} alt={`${name} website homepage screenshot`} loading="lazy" decoding="async" width={1792} height={854} style={{width:'100%',height:'auto',aspectRatio:'2.05',objectFit:'contain',transition:'transform .6s cubic-bezier(.2,.8,.2,1)'}} />
+                <Image src={`/images/${encodeURIComponent(filename)}`} alt={`${name} website homepage screenshot`} loading="lazy" sizes="(max-width: 480px) 88vw, (max-width: 850px) 84vw, (max-width: 1300px) 42vw, 28vw" width={1792} height={854} style={{width:'100%',height:'auto',aspectRatio:'2.05',objectFit:'contain',transition:'transform .6s cubic-bezier(.2,.8,.2,1)'}} />
               </a>
               <div style={{padding:24,display:'flex',flexDirection:'column',flex:1,alignItems:'flex-start'}}>
                 <span style={{fontSize:12,letterSpacing:2,color:"#086c50"}}>PROJECT {String(i+1).padStart(2,"0")}</span>
