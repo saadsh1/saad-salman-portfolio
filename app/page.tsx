@@ -20,17 +20,19 @@ export default function Page() {
       <Hero />
       <Ticker />
       <section id="projects" className="wrap" aria-labelledby="projects-title">
+        <style>{`@media (prefers-reduced-motion: no-preference){.project-preview:hover img,.project-preview:focus-visible img{transform:scale(1.035)}}`}</style>
         <div className="eyebrow">Independent concept projects</div>
         <h2 id="projects-title">Selected work.</h2>
         <p style={{maxWidth:680,margin:'24px 0 48px'}}>A collection of AI-assisted web experiences built using Claude and Codex, exploring e-commerce, hospitality and business websites.</p>
         <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%, 340px),1fr))',gap:24}}>
           {[["Al Musheer","Fashion storefront","https://musheer-two.vercel.app/"],["Velocity Wear","Sportswear storefront","https://velocity-wear-five.vercel.app/"],["Crusté","Artisan bakery","https://cruste.vercel.app/"],["EMBER","Fine dining","https://ember-steakhouse-official.vercel.app/"],["Apex Roofing","Home services","https://apex-roofing-official.vercel.app/"]].map(([name,category,url],i)=>(
             <article key={url} style={{border:'1px solid #d7dcd7',borderRadius:12,overflow:'hidden',background:'#fff'}}>
-              <a href={url} target="_blank" rel="noopener noreferrer" aria-label={`Open ${name} live website`} style={{display:'block',background:'#0c2224',color:'#bce89b',padding:'32px 24px',minHeight:150}}>
-                <span style={{fontSize:12,letterSpacing:2}}>PROJECT {String(i+1).padStart(2,'0')} / LIVE DEMO</span>
-                <h3 style={{fontSize:'clamp(36px,5vw,70px)',lineHeight:1.1,marginTop:20}}>{name} ↗</h3>
+              <a href={url} target="_blank" rel="noopener noreferrer" aria-label={`Open ${name} live website`} className="project-preview" style={{display:'block',overflow:'hidden',background:'#0c2224'}}>
+                <img src={`/images/${['al-musheer','velocity','cruste','ember','apex'][i]}.webp.png`} alt={`${name} website homepage screenshot`} loading="lazy" decoding="async" width={1792} height={854} style={{width:'100%',height:'auto',aspectRatio:'2.05',objectFit:'contain',transition:'transform .6s cubic-bezier(.2,.8,.2,1)'}} />
               </a>
               <div style={{padding:24}}>
+                <span style={{fontSize:12,letterSpacing:2,color:"#086c50"}}>PROJECT {String(i+1).padStart(2,"0")}</span>
+                <h3 style={{fontSize:"clamp(36px,4vw,60px)",lineHeight:1.1,margin:"10px 0"}}>{name}</h3>
                 <p>{category}</p>
                 <div style={{fontSize:13,margin:'12px 0 22px',color:'#086c50'}}>AI-assisted development · Concept project</div>
                 <a className="cta project-cta" href={url} target="_blank" rel="noopener noreferrer">View live project <ArrowUpRight /></a>
