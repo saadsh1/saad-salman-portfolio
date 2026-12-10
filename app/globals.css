@@ -176,3 +176,6 @@ nav .links{display:none}
 /* Tighten the transition between the two project galleries only. */
 #projects.wrap{padding-bottom:clamp(32px,4vw,64px)}
 #wordpress-projects.wrap{padding-top:clamp(32px,4vw,64px)}
+
+/* Keep mobile fixed navigation above all scrolling sections. */
+@media(max-width:900px){.hero{isolation:auto}.hero nav{z-index:110;overflow:visible}.hero nav .mobile-menu{max-height:calc(100dvh - 68px);overflow-y:auto}.progress{z-index:111;pointer-events:none}}
