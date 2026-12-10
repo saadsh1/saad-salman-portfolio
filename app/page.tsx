@@ -1,3 +1,4 @@
+import { ArrowUpRight } from 'lucide-react';
 import Hero from '@/components/Hero';
 import Ticker from '@/components/Ticker';
 import Expertise from '@/components/Expertise';
@@ -32,7 +33,7 @@ export default function Page() {
               <div style={{padding:24}}>
                 <p>{category}</p>
                 <div style={{fontSize:13,margin:'12px 0 22px',color:'#086c50'}}>AI-assisted development · Concept project</div>
-                <a className="cta" href={url} target="_blank" rel="noopener noreferrer">View live project ↗</a>
+                <a className="cta project-cta" href={url} target="_blank" rel="noopener noreferrer">View live project <ArrowUpRight /></a>
               </div>
             </article>
           ))}
