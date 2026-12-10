@@ -18,6 +18,7 @@ export default function Page() {
   return (
     <>
       <div className="progress" />
+      <main>
       <Hero />
       <Ticker />
       <section id="projects" className="wrap" aria-labelledby="projects-title">
@@ -69,6 +70,7 @@ export default function Page() {
       <Quote />
       <Faq />
       <Contact />
+      </main>
       <Footer />
       <WhatsAppButton />
       <BackToTop />
