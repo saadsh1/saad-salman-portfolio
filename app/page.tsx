@@ -41,6 +41,28 @@ export default function Page() {
           ))}
         </div>
       </section>
+      <section id="wordpress-projects" className="wrap" aria-labelledby="wordpress-projects-title">
+        <style>{`@media (prefers-reduced-motion: no-preference){.project-preview:hover img,.project-preview:focus-visible img{transform:scale(1.035)}}`}</style>
+        <div className="eyebrow">CMS development</div>
+        <h2 id="wordpress-projects-title">WordPress projects.</h2>
+        <p style={{maxWidth:680,margin:'24px 0 48px'}}>A selection of WordPress websites across e-commerce, automotive services and real estate.</p>
+        <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%, 340px),1fr))',gap:24}}>
+          {[["Furnishow","Furniture & E-commerce","https://tremendous-cornflowerblue-skunk-88.hostingersite.com","furnishow.png"],["Milk Bar","Bakery & E-commerce","https://plentiful-blue-emu-05.hostingersite.com","milkbar bakery.png"],["Auren","Fragrance & E-commerce","https://grateful-darkgoldenrod-cat-90.hostingersite.com","auren scents store.png"],["Velora","Automotive Services","https://candid-khaki-octopus-03.hostingersite.com","velora car wash.png"],["Meerab Properties","Real Estate","https://literary-blueviolet-sandpiper-82.hostingersite.com","meerab properties .png"]].map(([name,category,url,filename],i)=>(
+            <article key={url} style={{border:'1px solid #d7dcd7',borderRadius:12,overflow:'hidden',background:'#fff'}}>
+              <a href={url} target="_blank" rel="noopener noreferrer" aria-label={`Open ${name} live website`} className="project-preview" style={{display:'block',overflow:'hidden',background:'#0c2224'}}>
+                <img src={`/images/${encodeURIComponent(filename)}`} alt={`${name} website homepage screenshot`} loading="lazy" decoding="async" width={1792} height={854} style={{width:'100%',height:'auto',aspectRatio:'2.05',objectFit:'contain',transition:'transform .6s cubic-bezier(.2,.8,.2,1)'}} />
+              </a>
+              <div style={{padding:24}}>
+                <span style={{fontSize:12,letterSpacing:2,color:"#086c50"}}>PROJECT {String(i+1).padStart(2,"0")}</span>
+                <h3 style={{fontSize:"clamp(36px,4vw,60px)",lineHeight:1.1,margin:"10px 0"}}>{name}</h3>
+                <p>{category}</p>
+                <div style={{fontSize:13,margin:'12px 0 22px',color:'#086c50'}}>WordPress development</div>
+                <a className="cta project-cta" href={url} target="_blank" rel="noopener noreferrer">View live project <ArrowUpRight /></a>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
       <Expertise />
       <Experience />
       <Quote />
