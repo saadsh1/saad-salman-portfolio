@@ -49,6 +49,15 @@ export default function Experience() {
           </a>
         </div>
       </div>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        alt="Illustrative design presentation"
+        className="journey-extra"
+        loading="lazy"
+        src="/images/journey.webp"
+        width={1448}
+        height={1086}
+      />
       <div className="career-stack sticky-stack" id="career-start">
         <div className="career-stage">
           <div className="career-frame">
@@ -74,7 +83,7 @@ export default function Experience() {
                 </div>
                 <div className="career-img">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <div className="career-brand"><span>0{i + 1} / PROFESSIONAL EXPERIENCE</span><strong>{c.company}</strong><span>{c.tag}</span></div>
+                  <img alt={c.alt} loading="lazy" src={c.img} width={1448} height={1086} />
                 </div>
               </article>
             ))}
