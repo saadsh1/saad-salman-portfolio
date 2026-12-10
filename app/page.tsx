@@ -32,7 +32,7 @@ export default function Page() {
               </a>
               <div style={{padding:24,display:'flex',flexDirection:'column',flex:1,alignItems:'flex-start'}}>
                 <span style={{fontSize:12,letterSpacing:2,color:"#086c50"}}>PROJECT {String(i+1).padStart(2,"0")}</span>
-                <h3 style={{fontSize:"clamp(36px,4vw,60px)",lineHeight:1.1,margin:"10px 0",minHeight:'2.2em'}}>{name}</h3>
+                <h3 style={{fontSize:"clamp(24px,2.7vw,42px)",lineHeight:1.1,margin:"10px 0",whiteSpace:'nowrap',letterSpacing:'-0.025em',maxWidth:'100%'}}>{name}</h3>
                 <p>{category}</p>
                 <div style={{fontSize:13,margin:'12px 0 22px',color:'#086c50'}}>Independent concept project</div>
                 <a className="cta project-cta" style={{marginTop:"auto"}} href={url} target="_blank" rel="noopener noreferrer">View live project <ArrowUpRight /></a>
@@ -54,7 +54,7 @@ export default function Page() {
               </a>
               <div style={{padding:24,display:'flex',flexDirection:'column',flex:1,alignItems:'flex-start'}}>
                 <span style={{fontSize:12,letterSpacing:2,color:"#086c50"}}>PROJECT {String(i+1).padStart(2,"0")}</span>
-                <h3 style={{fontSize:"clamp(36px,4vw,60px)",lineHeight:1.1,margin:"10px 0",minHeight:'2.2em'}}>{name}</h3>
+                <h3 style={{fontSize:"clamp(24px,2.7vw,42px)",lineHeight:1.1,margin:"10px 0",whiteSpace:'nowrap',letterSpacing:'-0.025em',maxWidth:'100%'}}>{name}</h3>
                 <p>{category}</p>
                 <div style={{fontSize:13,margin:'12px 0 22px',color:'#086c50'}}>WordPress development</div>
                 <a className="cta project-cta" style={{marginTop:"auto"}} href={url} target="_blank" rel="noopener noreferrer">View live project <ArrowUpRight /></a>
