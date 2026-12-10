@@ -8,31 +8,31 @@ const ITEMS = [
   {
     title: 'Frontend development',
     desc: 'Building responsive, reusable interfaces with React, Next.js and JavaScript.',
-    img: '/images/expertise-frontend.webp',
+    img: '/images/apex.webp.png',
     alt: 'frontend development',
   },
   {
     title: 'CMS development',
     desc: 'Creating and customizing WordPress, Shopify and Wix websites with flexible content structures.',
-    img: '/images/expertise-cms.webp',
+    img: '/images/furnishow.png',
     alt: 'cms development',
   },
   {
     title: 'UI/UX design',
     desc: 'Turning Figma designs into accessible, responsive interfaces and consistent design systems.',
-    img: '/images/expertise-uiux.webp',
+    img: '/images/cruste.webp.png',
     alt: 'ui ux design',
   },
   {
     title: 'Web performance & SEO',
     desc: 'Optimizing Core Web Vitals, page speed, SEO and cross-browser compatibility.',
-    img: '/images/expertise-performance.webp',
+    img: '/images/fpg.png',
     alt: 'performance seo',
   },
   {
     title: 'E-commerce development',
     desc: 'Building responsive online stores and intuitive shopping experiences.',
-    img: '/images/expertise-ecommerce.webp',
+    img: '/images/velocity.webp.png',
     alt: 'E-commerce development',
   },
 ];
