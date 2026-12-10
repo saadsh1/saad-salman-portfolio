@@ -3,7 +3,6 @@ import Hero from '@/components/Hero';
 import Ticker from '@/components/Ticker';
 import Expertise from '@/components/Expertise';
 import Experience from '@/components/Experience';
-import Quote from '@/components/Quote';
 import Faq from '@/components/Faq';
 import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
@@ -65,7 +64,6 @@ export default function Page() {
       </section>
       <Expertise />
       <Experience />
-      <Quote />
       <Faq />
       <Contact />
       <Footer />
