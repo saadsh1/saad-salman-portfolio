@@ -7,7 +7,7 @@ const CAREERS = [
   {
     tag: 'CMS Developer',
     company: 'PENAXIS',
-    text: 'Building responsive WordPress, Shopify and Wix websites, custom themes, reusable sections and CMS integrations.',
+    text: 'Developing responsive websites and custom web applications using React, Next.js, WordPress, Shopify and Wix, with a focus on seamless user experiences, scalable components and performance optimization.',
     tenure: 'Aug 2026 – Present',
     img: '/images/career-penaxis.webp',
     alt: 'Illustrative website design review',
