@@ -95,8 +95,8 @@ export default function Expertise() {
     if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
       gsap.registerPlugin(ScrollTrigger);
       mm = gsap.matchMedia();
-      // Pinned scroll-driven steps only on large, tall screens.
-      mm.add('(min-width: 901px) and (min-height: 700px)', () => {
+      // Enable pinned scroll-driven steps on desktop regardless of viewport height.
+      mm.add('(min-width: 901px)', () => {
         pinRef.current = ScrollTrigger.create({
           trigger: sectionRef.current,
           start: 'top top',
