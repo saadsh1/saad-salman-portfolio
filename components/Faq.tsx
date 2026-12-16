@@ -1,43 +1,31 @@
 const FAQS = [
   [
-    'What is your professional focus?',
-    'I specialise in CMS and frontend development, building responsive, high-performance websites that look great and work smoothly on every device. I care about clean structure, fast load times and interfaces that are easy for both visitors and clients to use.',
+    'What kind of websites do you develop?',
+    'I build business websites, e-commerce stores and custom frontend experiences. My work includes company websites, restaurant and hospitality websites, online stores, real estate websites and healthcare websites.',
   ],
   [
-    'Which platforms do you work with?',
-    'On the CMS side I work with WordPress, Shopify and Wix (including Wix Studio and Velo). For custom builds I use React and Next.js, and I have also developed themes for Odoo. I pick the platform that best fits the project, the budget and how the client wants to manage content.',
+    'Which technologies and platforms do you work with?',
+    'My work spans WordPress and Elementor, Shopify, Wix, React and Next.js. I also use HTML, CSS, JavaScript, TypeScript and REST APIs as part of website development.',
   ],
   [
-    'How do you turn designs into websites?',
-    'I start from the Figma layout and break it into reusable components and sections, so the site stays consistent and easy to update. Every section is built mobile-first and tested across screen sizes and browsers, keeping spacing, typography and interactions true to the original design.',
+    'Do you develop e-commerce websites?',
+    'Yes. I work on e-commerce experiences including storefront layouts, product presentation, collections and responsive shopping interfaces across CMS and custom website projects.',
   ],
   [
-    'Do you work with e-commerce websites?',
-    'Yes. My CMS work includes building and maintaining Shopify stores, from setting up product pages and collections to customising themes. I focus on clear product presentation, a smooth checkout path and fast-loading pages, because these directly affect sales.',
+    'Can you convert Figma designs into websites?',
+    'Yes. I can translate Figma layouts into responsive website sections and reusable interface components, while paying attention to typography, spacing, visual consistency and usability.',
   ],
   [
-    'How can we connect?',
-    'The quickest way is WhatsApp or LinkedIn, and you can also reach me by email. Share a short overview of what you need and I will get back to you to discuss the next steps.',
+    'How do you approach website performance?',
+    'I look at image optimization, loading behaviour, responsive implementation, code structure and Core Web Vitals. I also check the experience across different screen sizes and browsers.',
   ],
   [
-    'How do you optimize websites?',
-    'I work on Core Web Vitals, image optimisation, lazy loading and code splitting to keep pages fast. Alongside performance, I handle on-page SEO basics such as clean headings, meta tags and semantic markup, and check cross-browser compatibility so the site performs well everywhere.',
+    'What kind of projects have you worked on?',
+    'My portfolio includes projects across home services, fashion, food and hospitality, real estate, furniture, fragrance, automotive services and healthcare. You can explore the selected work section to see the live websites.',
   ],
   [
-    'What is your design experience?',
-    'I design in Figma, from wireframes and user flows to polished, responsive interfaces. I also build scalable design systems with consistent colours, typography and components, which makes development faster and keeps the product visually consistent as it grows.',
-  ],
-  [
-    'What is your technical background?',
-    'My core stack includes HTML, CSS, JavaScript, PHP, React, Next.js, REST APIs and Git. I have worked on SSR and SSG pages and API integrations, and my profile also includes Python, Django and Flutter, which helps me understand projects beyond the frontend.',
-  ],
-  [
-    'What is your educational background?',
-    'I completed a BS in Information Technology at The University of Lahore, and my Intermediate in Computer Science (ICS) at Government College University, Lahore. Alongside my studies I have kept building practical skills through real client and agency projects.',
-  ],
-  [
-    'How can we discuss a project?',
-    'Send me a message on WhatsApp, LinkedIn or email with your project goals, the pages or features you need, any design references and your timeline. I will review it and reply with a suggested approach and next steps.',
+    'How can we discuss a project or opportunity?',
+    'Connect with me on LinkedIn or email me with a short overview of the role, project requirements and timeline. I will review the details and get back to you.',
   ],
 ];
 
