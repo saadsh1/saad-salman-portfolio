@@ -36,7 +36,13 @@ export default function Navbar() {
           FAQ<span className="faq-suffix">{"'s"}</span>
         </a>
       </div>
-      <a className="cta nav-cta" href="#contact">
+      <a
+        className="cta nav-cta"
+        href="https://www.linkedin.com/in/muhammad-saad-salman-69ad/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Connect with Saad Salman on LinkedIn (opens in a new tab)"
+      >
         Let&apos;s connect <ArrowUpRight />
       </a>
       <button
