@@ -114,20 +114,26 @@ export default function Expertise() {
         };
       });
 
-      // Mobile/tablet: keep the page naturally scrollable and advance the orbit
-      // as the expertise section moves through the viewport (no section pinning).
+      // Mobile/tablet: use the same pinned, scroll-scrubbed experience as desktop.
+      // The responsive CSS keeps the content in a single-column viewport layout.
       mm.add('(max-width: 900px)', () => {
-        const trigger = ScrollTrigger.create({
+        pinRef.current = ScrollTrigger.create({
           trigger: sectionRef.current,
-          start: 'top 35%',
-          end: 'bottom 70%',
-          scrub: 0.8,
+          start: 'top top',
+          end: '+=1600',
+          pin: true,
+          pinSpacing: true,
+          scrub: 1,
+          anticipatePin: 1,
+          invalidateOnRefresh: true,
           onUpdate: (s) => {
             const n = Math.min(4, Math.floor(s.progress * 5));
             if (n !== currentRef.current) setStep(n);
           },
         });
-        return () => trigger.kill();
+        return () => {
+          pinRef.current = null;
+        };
       });
     }
 
