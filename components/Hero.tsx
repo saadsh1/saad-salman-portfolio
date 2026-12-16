@@ -21,11 +21,11 @@ export default function Hero() {
           Muhammad Saad<span>Salman.</span>
         </h1>
         <p>
-          Building responsive, high-performance websites with thoughtful design and modern development.
+          I build responsive websites, e-commerce experiences and modern web interfaces using WordPress, Shopify, React and Next.js.
         </p>
         <div style={{display:"flex",flexWrap:"wrap",gap:12,alignItems:"center"}}>
-          <a className="cta" href="#experience">
-            Explore my journey <ArrowDownRight />
+          <a className="cta" href="#projects">
+            Explore my work <ArrowDownRight />
           </a>
           <a className="cta" href="/SAAD%20SALMAN%20RESUME%20UPDATED.pdf" download="Muhammad-Saad-Salman-Resume.pdf">
             Download resume <Download />
