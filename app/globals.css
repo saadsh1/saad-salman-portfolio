@@ -179,3 +179,33 @@ nav .links{display:none}
 
 /* Keep mobile fixed navigation above all scrolling sections. */
 @media(max-width:900px){.hero{isolation:auto}.hero nav{z-index:110;overflow:visible}.hero nav .mobile-menu{max-height:calc(100dvh - 68px);overflow-y:auto}.progress{z-index:111;pointer-events:none}}
+
+
+/* Mobile expertise: keep the full composition inside the pinned viewport. */
+@media(max-width:900px){
+  .expert-stage{
+    min-height:100svh;
+    height:100svh;
+    padding:34px 6vw;
+    grid-template-columns:minmax(0,1fr);
+    grid-template-rows:auto minmax(0,1fr);
+    align-content:center;
+    gap:12px;
+  }
+  .expert-info{min-width:0}
+  .expert .eyebrow{margin-bottom:16px}
+  .expert h2{font-size:clamp(42px,10vw,68px);line-height:.94}
+  .expert-info h3{font-size:clamp(30px,7.5vw,44px);margin:18px 0 10px}
+  .expert-info p{font-size:15px;line-height:1.5}
+  .expert .steps{gap:8px;margin-top:20px}
+  .expert .steps button{width:40px;height:40px;flex:0 0 40px}
+  .expert .orbit{width:min(72vw,340px);margin:8px auto 0;align-self:center}
+}
+@media(max-width:380px){
+  .expert-stage{padding:26px 6vw;gap:8px}
+  .expert h2{font-size:clamp(38px,9.5vw,48px)}
+  .expert-info h3{font-size:28px;margin:14px 0 8px}
+  .expert .steps{margin-top:14px}
+  .expert .steps button{width:36px;height:36px;flex-basis:36px}
+  .expert .orbit{width:min(68vw,280px)}
+}
