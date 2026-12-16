@@ -10,7 +10,7 @@ export default function Contact() {
           <br />
           {"what's next."}
         </h2>
-        <p>Let’s discuss your website, frontend development or CMS project.</p>
+        <p>Have a website project, an opportunity or an idea worth building? Let's connect and discuss the next step.</p>
         <div className="contact-meta">
           <Linkedin />
           <span>Project enquiries &amp; professional connections</span>
@@ -18,13 +18,13 @@ export default function Contact() {
         <a
           className="cta"
           href="https://www.linkedin.com/in/muhammad-saad-salman-69ad/"
-          rel="noopener"
+          rel="noopener noreferrer"
           target="_blank"
         >
           Connect on LinkedIn <ArrowUpRight />
         </a>
         <a className="text-link" href="mailto:saadshykh69@gmail.com">
-          Get in touch <ArrowUpRight />
+          Email me <ArrowUpRight />
         </a>
       </div>
       {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -35,7 +35,6 @@ export default function Contact() {
         width={1448}
         height={1086}
       />
-      
     </section>
   );
 }
