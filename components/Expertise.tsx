@@ -95,7 +95,8 @@ export default function Expertise() {
     if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
       gsap.registerPlugin(ScrollTrigger);
       mm = gsap.matchMedia();
-      // Enable pinned scroll-driven steps on desktop regardless of viewport height.
+
+      // Desktop: pin the section and scrub through all five expertise steps.
       mm.add('(min-width: 901px)', () => {
         pinRef.current = ScrollTrigger.create({
           trigger: sectionRef.current,
@@ -111,6 +112,22 @@ export default function Expertise() {
         return () => {
           pinRef.current = null;
         };
+      });
+
+      // Mobile/tablet: keep the page naturally scrollable and advance the orbit
+      // as the expertise section moves through the viewport (no section pinning).
+      mm.add('(max-width: 900px)', () => {
+        const trigger = ScrollTrigger.create({
+          trigger: sectionRef.current,
+          start: 'top 35%',
+          end: 'bottom 70%',
+          scrub: 0.8,
+          onUpdate: (s) => {
+            const n = Math.min(4, Math.floor(s.progress * 5));
+            if (n !== currentRef.current) setStep(n);
+          },
+        });
+        return () => trigger.kill();
       });
     }
 
