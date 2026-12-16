@@ -7,31 +7,31 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 const ITEMS = [
   {
     title: 'Frontend development',
-    desc: 'Building responsive, reusable interfaces with React, Next.js and JavaScript.',
+    desc: 'Building responsive interfaces and reusable components with React, Next.js, JavaScript and modern CSS.',
     img: '/images/expertise-frontend.webp?v=2',
     alt: 'frontend development',
   },
   {
     title: 'CMS development',
-    desc: 'Creating and customizing WordPress, Shopify and Wix websites with flexible content structures.',
+    desc: 'Developing and customizing WordPress and Elementor websites, Shopify storefronts and Wix sites to fit different content and business needs.',
     img: '/images/expertise-cms.webp?v=2',
     alt: 'cms development',
   },
   {
     title: 'UI/UX design',
-    desc: 'Turning Figma designs into accessible, responsive interfaces and consistent design systems.',
+    desc: 'Translating Figma layouts into clear, responsive interfaces with consistent typography, spacing and reusable components.',
     img: '/images/expertise-uiux.webp?v=2',
     alt: 'ui ux design',
   },
   {
     title: 'Web performance & SEO',
-    desc: 'Optimizing Core Web Vitals, page speed, SEO and cross-browser compatibility.',
+    desc: 'Improving image delivery, loading performance, Core Web Vitals, on-page SEO and cross-browser behaviour.',
     img: '/images/expertise-performance.webp?v=2',
     alt: 'performance seo',
   },
   {
     title: 'E-commerce development',
-    desc: 'Building responsive online stores and intuitive shopping experiences.',
+    desc: 'Creating responsive storefronts with clear product pages, collections and smooth browsing experiences.',
     img: '/images/expertise-ecommerce.webp?v=2',
     alt: 'E-commerce development',
   },
